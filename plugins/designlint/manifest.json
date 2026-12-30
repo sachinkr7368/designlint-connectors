@@ -1,0 +1,43 @@
+{
+  "manifest_version": "0.3",
+  "name": "designlint",
+  "display_name": "DesignLint",
+  "description": "Review React UI drift locally with the DesignLint toolkit. Requires Solo or Team.",
+  "author": {
+    "name": "DesignLint"
+  },
+  "version": "1.0.0",
+  "homepage": "https://designlint.in",
+  "icon": "logo.png",
+  "server": {
+    "type": "node",
+    "entry_point": "connector.cjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/connector.cjs"
+      ],
+      "env": {
+        "DESIGNLINT_ROOT": "${user_config.project}"
+      }
+    }
+  },
+  "user_config": {
+    "project": {
+      "type": "directory",
+      "title": "Project folder",
+      "description": "One trusted Git or JavaScript project. Install the DesignLint toolkit first.",
+      "required": true
+    }
+  },
+  "tools": [
+    {
+      "name": "scan_file",
+      "description": "Check a React file for design drift"
+    },
+    {
+      "name": "get_design_tokens",
+      "description": "Read local project design tokens"
+    }
+  ]
+}

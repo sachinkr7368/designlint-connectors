@@ -1,0 +1,13 @@
+{
+  "name": "designlint-tools",
+  "owner": {
+    "name": "DesignLint"
+  },
+  "plugins": [
+    {
+      "name": "designlint",
+      "source": "./plugins/designlint",
+      "description": "Review React UI drift locally with the DesignLint toolkit. Requires Solo or Team."
+    }
+  ]
+}

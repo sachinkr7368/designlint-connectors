@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sachinkr7368/designlint",
+  "title": "DesignLint",
+  "description": "Review React UI drift locally with the DesignLint toolkit. Requires Solo or Team.",
+  "version": "1.0.0",
+  "websiteUrl": "https://designlint.in",
+  "repository": {
+    "url": "https://github.com/sachinkr7368/designlint-connectors",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sachinkr7368/designlint-connectors/releases/download/v1.0.0/designlint.mcpb",
+      "fileSha256": "89477f2474f7cd49ab947fb3dd6e359fedf0c670f17331e6b845227c17fc4abe",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

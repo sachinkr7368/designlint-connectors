@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "designlint": {
+      "command": "node",
+      "args": [
+        "${CURSOR_PLUGIN_ROOT}/connector.cjs"
+      ]
+    }
+  }
+}

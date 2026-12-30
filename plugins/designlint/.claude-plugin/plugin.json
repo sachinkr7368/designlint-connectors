@@ -1,0 +1,10 @@
+{
+  "name": "designlint",
+  "version": "1.0.0",
+  "description": "Review React UI drift locally with the DesignLint toolkit. Requires Solo or Team.",
+  "author": {
+    "name": "DesignLint"
+  },
+  "homepage": "https://designlint.in",
+  "repository": "https://github.com/sachinkr7368/designlint-connectors"
+}
